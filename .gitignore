@@ -4,3 +4,7 @@ share/gemini/tmp/
 share/gemini/google_accounts.json
 share/gemini/installation_id
 share/gemini/state.json
+share/gemini/projects.json
+share/gemini/trustedFolders.json
+share/gemini/extension_integrity.json
+share/gemini/history/
